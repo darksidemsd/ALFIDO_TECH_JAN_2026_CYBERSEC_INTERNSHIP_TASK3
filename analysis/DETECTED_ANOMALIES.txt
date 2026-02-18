@@ -1,0 +1,8 @@
+DETECTED ANOMALIES
+
+1. Multiple failed login attempts from external IP 185.243.115.84
+2. Successful login from same IP after failed attempts
+3. Suspicious executable file "malware.exe" downloaded
+4. New user account "backup_admin" created unexpectedly
+5. Privilege escalation granted to backup_admin account
+

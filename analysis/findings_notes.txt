@@ -1,0 +1,26 @@
+INVESTIGATION NOTES
+
+During log analysis, several suspicious events were identified.
+
+Initial review showed normal internal login from IP 192.168.1.10.
+
+Shortly after, three consecutive failed login attempts occurred from external IP 185.243.115.84, suggesting a possible brute-force attempt.
+
+This was followed by a successful login from the same IP address, indicating that the attacker may have successfully guessed the password.
+
+After gaining access, the system recorded a download of a suspicious executable file named malware.exe. This could indicate malicious payload delivery or backdoor installation.
+
+Later events showed the creation of a new user account named backup_admin, which was not part of normal system activity.
+
+Finally, the backup_admin account was granted administrative privileges, indicating privilege escalation and persistence setup.
+
+Based on this sequence, the incident likely involved:
+
+- Brute-force authentication attempt
+- Unauthorized system access
+- Malware deployment
+- Creation of persistent admin account
+- Privilege escalation
+
+This confirms a high-risk security compromise scenario requiring containment and investigation.
+

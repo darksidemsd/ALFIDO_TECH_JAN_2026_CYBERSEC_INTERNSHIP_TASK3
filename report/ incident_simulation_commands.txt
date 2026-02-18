@@ -1,0 +1,49 @@
+->mkdir incident_simulation      
+
+# Creates a new folder named "incident_simulation" to store your project files
+
+
+->cd incident_simulation        
+
+# Changes the terminal location into that folder so you can work inside it
+
+
+->nano suspicious_log.txt        
+
+# Opens the nano text editor to create/edit a file called suspicious_log.txt
+
+
+->cat suspicious_log.txt        
+
+# Displays the contents of the log file directly in the terminal
+
+
+->grep "Failed login" suspicious_log.txt     
+
+# Searches the file and shows only lines containing "Failed login"
+
+
+->grep "Failed login" suspicious_log.txt | wc -l     
+
+# Counts how many lines contain "Failed login"
+
+
+->grep "185.243.115.84" suspicious_log.txt   
+
+# Finds every log entry containing the suspicious IP address
+
+
+->grep "ALERT" suspicious_log.txt           
+
+# Shows only the high-severity alert events from the log file
+
+
+->nano incident_report.txt       
+
+# Opens nano to create and write your incident report
+
+
+->nano detected_anomalies.txt    
+
+# Opens nano to create a file listing detected suspicious activities
+

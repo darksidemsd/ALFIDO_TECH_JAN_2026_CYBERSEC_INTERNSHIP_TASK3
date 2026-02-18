@@ -1,0 +1,80 @@
+INCIDENT RESPONSE REPORT
+Project: Log Analysis Simulation
+Analyst: Ds
+System: Kali Linux
+Date: 18 Feb 2026 (from log timeline)
+
+---
+
+1. INCIDENT SUMMARY
+
+Suspicious activity was detected in system authentication logs involving multiple failed login attempts from an external IP address followed by successful access, malware download, creation of a new user account, and privilege escalation. This pattern indicates a potential brute-force compromise and post-exploitation activity.
+
+---
+
+2. INCIDENT TIMELINE
+
+09:12:33 — Successful login from internal IP 192.168.1.10
+09:14:01 — Failed login attempt from 185.243.115.84
+09:14:05 — Failed login attempt from 185.243.115.84
+09:14:09 — Failed login attempt from 185.243.115.84
+09:15:22 — Successful login from 185.243.115.84
+09:17:45 — Suspicious file malware.exe downloaded
+09:20:10 — New user account "backup_admin" created
+09:22:55 — Privilege escalation: backup_admin granted admin rights
+
+---
+
+3. DETECTED ANOMALIES
+
+• Multiple failed login attempts from same external IP
+• Successful login immediately after brute-force attempts
+• Malware download detected
+• Unauthorized new admin account creation
+• Privilege escalation event detected
+
+---
+
+4. INDICATORS OF COMPROMISE (IOCs)
+
+Malicious IP Address: 185.243.115.84
+Suspicious File: malware.exe
+Compromised Account: admin
+Unauthorized Account: backup_admin
+
+---
+
+5. IMPACT ASSESSMENT
+
+The attacker gained administrative access to the system and created a persistent privileged account. Malware presence indicates potential system compromise, data theft, or further lateral movement risk.
+
+Severity Level: HIGH
+
+---
+
+6. RESPONSE ACTIONS (RECOMMENDED)
+
+a. Block IP 185.243.115.84 on firewall immediately
+
+b. Disable and investigate backup_admin account
+
+c. Reset passwords for admin and privileged users
+
+d. Remove malware.exe and scan system fully
+
+e. Review logs for additional attacker activity
+
+f. Enable account lockout policy after failed attempts
+
+g. Monitor network for repeated access from suspicious IP
+
+---
+
+7. CONCLUSION
+
+Log analysis confirms a likely brute-force attack leading to system compromise and privilege escalation. Immediate containment and forensic investigation are required to ensure system integrity and prevent further unauthorized access.
+
+---
+
+END OF REPORT
+
